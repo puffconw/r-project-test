@@ -98,6 +98,6 @@ This repository was developed with assistance from ChatGPT for help with reposit
 
 1. U.S. Environmental Protection Agency. Toxics Release Inventory (TRI) Program. Accessed March 18, 2026. https://www.epa.gov/toxics-release-inventory-tri-program
 
-2. Agarwal N, Banternghansa C, Bui LTM. Toxic exposure in America: estimating fetal and infant health outcomes from 14 years of TRI reporting. J Health Econ. 2010;29(4):557-574. https://economics.mit.edu/sites/default/files/publications/JHE2010.pdf :contentReference[oaicite:0]{index=0}
+2. Agarwal N, Banternghansa C, Bui LTM. Toxic exposure in America: estimating fetal and infant health outcomes from 14 years of TRI reporting. J Health Econ. 2010;29(4):557-574. https://economics.mit.edu/sites/default/files/publications/JHE2010.pdf 
 
-3. Wilson SM, Fraser-Rahim H, Williams E, et al. Assessment of the distribution of toxic release inventory facilities in metropolitan Charleston: an environmental justice case study. Am J Public Health. 2012;102(10):1974-1980. https://doi.org/10.2105/AJPH.2012.300700 :contentReference[oaicite:1]{index=1}
+3. Wilson SM, Fraser-Rahim H, Williams E, et al. Assessment of the distribution of toxic release inventory facilities in metropolitan Charleston: an environmental justice case study. Am J Public Health. 2012;102(10):1974-1980. https://doi.org/10.2105/AJPH.2012.300700 
